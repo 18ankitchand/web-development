@@ -1,0 +1,2 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Implement interactive counter</title></head><body><button id="minus">−</button><output id="count">0</output><button id="plus">+</button><script>let n=0;const render=()=>document.querySelector('#count').value=n;document.querySelector('#minus').onclick=()=>{n--;render()};document.querySelector('#plus').onclick=()=>{n++;render()};</script></body></html>
