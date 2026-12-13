@@ -1,0 +1,2 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Demonstrate delegated click events</title></head><body><ul><li><button data-topic="HTML">HTML</button></li><li><button data-topic="CSS">CSS</button></li></ul><output aria-live="polite"></output><script>document.querySelector('ul').addEventListener('click',e=>{const b=e.target.closest('button[data-topic]');if(b)document.querySelector('output').value='Selected '+b.dataset.topic;});</script></body></html>
