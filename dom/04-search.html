@@ -1,0 +1,2 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Implement live list filtering</title></head><body><label>Search <input type="search"></label><ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul><script>document.querySelector('input').oninput=e=>{const q=e.target.value.toLowerCase();document.querySelectorAll('li').forEach(li=>li.hidden=!li.textContent.toLowerCase().includes(q));};</script></body></html>
