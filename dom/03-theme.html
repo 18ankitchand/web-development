@@ -1,0 +1,2 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Add theme toggle</title></head><body><style>body{background:white;color:#222}body.dark{background:#222;color:white}</style><button aria-pressed="false">Dark mode</button><script>const b=document.querySelector('button');b.onclick=()=>{const active=document.body.classList.toggle('dark');b.setAttribute('aria-pressed',active);b.textContent=active?'Light mode':'Dark mode'};</script></body></html>
