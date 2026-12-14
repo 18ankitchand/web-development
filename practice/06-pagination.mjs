@@ -1,0 +1,1 @@
+export function paginate(items,page=1,size=5){if(!Number.isInteger(page)||page<1||!Number.isInteger(size)||size<1)throw new RangeError('Invalid page or size');return {items:items.slice((page-1)*size,page*size),totalPages:Math.ceil(items.length/size)};}
