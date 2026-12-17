@@ -1,0 +1,1 @@
+export function debounce(fn,delay=200){if(!Number.isFinite(delay)||delay<0)throw new RangeError('Invalid delay');let timer;function wrapped(...args){clearTimeout(timer);timer=setTimeout(()=>{timer=undefined;fn.apply(this,args)},delay);}wrapped.cancel=()=>{clearTimeout(timer);timer=undefined;};return wrapped;}
