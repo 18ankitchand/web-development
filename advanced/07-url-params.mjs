@@ -1,0 +1,1 @@
+export function buildSearchUrl(base,filters){const url=new URL(base);for(const [key,value] of Object.entries(filters)){if(value===null||value===undefined||value==='')url.searchParams.delete(key);else url.searchParams.set(key,String(value));}return url.toString();}
