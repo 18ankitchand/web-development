@@ -1,0 +1,2 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Build custom color preview</title></head><body><label>Choose color <input type="color" value="#2563eb"></label><output></output><div id="sample" style="width:150px;height:100px;border:1px solid"></div><script>const input=document.querySelector('input');function render(){document.querySelector('output').value=input.value;document.querySelector('#sample').style.backgroundColor=input.value;}input.oninput=render;render();</script></body></html>
