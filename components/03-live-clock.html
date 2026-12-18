@@ -1,0 +1,2 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Build local time display</title></head><body><h1>Local time</h1><time id="clock"></time><script>const clock=document.querySelector('#clock');function tick(){const now=new Date();clock.textContent=now.toLocaleTimeString();clock.dateTime=now.toISOString();}tick();setInterval(tick,1000);</script></body></html>
